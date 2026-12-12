@@ -1,0 +1,19 @@
+[package]
+name = "jiaolong-fan"
+version = "0.1.0"
+edition = "2021"
+publish = false
+license = "GPL-3.0-only"
+description = "TrafficMonitor plugin: fan speed, CPU power limit and GPU power from the Jiaolong control center"
+
+[lib]
+name = "JiaolongFan"
+crate-type = ["cdylib"]
+path = "src/lib.rs"
+
+[profile.release]
+# 主程序直接调用这里的函数，出错时不能让 Rust 的恐慌展开进别人的代码
+panic = "abort"
+opt-level = "s"
+lto = true
+codegen-units = 1

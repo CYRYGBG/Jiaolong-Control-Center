@@ -1,0 +1,2 @@
+#!/bin/sh
+exec pwsh -NoProfile -File tests/check-staged.ps1

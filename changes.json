@@ -1,0 +1,2074 @@
+{
+  "Assets/ColorWheelPicker.png": {
+    "file": "Assets/ColorWheelPicker.png",
+    "sha": "408d057c43bf3df6eabb6823a777ea24634e7554b525da738bc1e7d38a879bda"
+  },
+  "Assets/Working_194x194.png": {
+    "file": "Assets/Working_194x194.png",
+    "sha": "787f94f9e2e3f1d8454d0c2f3b46f3f966f7caace6fd152eddc1ad0a5545f348"
+  },
+  "Assets/background.png": {
+    "file": "Assets/background.png",
+    "sha": "453deac2bcb246dbbf0cbdf17ce532118fd745a80550566437546188033b8b59"
+  },
+  "Assets/fast_194x194.png": {
+    "file": "Assets/fast_194x194.png",
+    "sha": "2470c7d6b51688483cb20f112c32fc9866f308adea46b8fdf8908faa4eb7fd68"
+  },
+  "Assets/gcc.ico": {
+    "file": "Assets/gcc.ico",
+    "sha": "ad16ba5f923188b1efa8e6f1e7543565d8d1b3d9a33cbc48403418815c09adb3"
+  },
+  "Assets/menu_60x64.png": {
+    "file": "Assets/menu_60x64.png",
+    "sha": "f48fb67f141997ed73fc1bb035bfe5b43464268ff42dde15ba730a96d8a4000d"
+  },
+  "Assets/minsize_60x64.png": {
+    "file": "Assets/minsize_60x64.png",
+    "sha": "3b0dedc77774e5d0cf0912aa9058dec9ee070eb8411b02e31cce8a416b98f657"
+  },
+  "Assets/off_60x64.png": {
+    "file": "Assets/off_60x64.png",
+    "sha": "8aa7cab06e3e506d091db46edff407693dc45c8457a55744fa914d2d11ca3833"
+  },
+  "Assets/playing_194x194.png": {
+    "file": "Assets/playing_194x194.png",
+    "sha": "8f82464abec2c747978b7ec2730a8b18ad99b2ada50e59528a1bd8243643be18"
+  },
+  "Assets/ring_144x144.png": {
+    "file": "Assets/ring_144x144.png",
+    "sha": "313b3fea4bfd25148d8f92dab8f500ffd367cab94b5f8b9ad5d94baacf964d98"
+  },
+  "Assets/ring_88x88.png": {
+    "file": "Assets/ring_88x88.png",
+    "sha": "c912fed4d3aff1dc98f014cd7b7032b969982faf5dd816541a793af407d37625"
+  },
+  "BLD.WMIOperation/EventLogHelper.cs": {
+    "before": "cc6db5b786644a430ae09883b38a570d28e650a76715a77e5adc12950eb4f0f9",
+    "edits": []
+  },
+  "BLD.WMIOperation/WMICPUPower.cs": {
+    "before": "c18521a13ff44044092d048a6fe2d53764ee8229573904ceb39557e53b0dd28c",
+    "edits": []
+  },
+  "BLD.WMIOperation/WMIEventName.cs": {
+    "before": "8e63f868ee82e19c51c0591a01d8fd6bc38496e868d78cc609a57078ff080dfa",
+    "edits": []
+  },
+  "BLD.WMIOperation/WMIEventService.cs": {
+    "before": "cc18c39736db321249f630e39705ca177f017360c39a4535e2afcaa48a0144df",
+    "edits": []
+  },
+  "BLD.WMIOperation/WMIEventType.cs": {
+    "before": "848ab5fdf0dfb9f842990e334cbbcb69a6eeeeabd65ea17b1211d51e3da8d2d7",
+    "edits": []
+  },
+  "BLD.WMIOperation/WMIGPUMode.cs": {
+    "before": "40812150f0c5ce11d82a4e62ce74f0f3a319d9bea24086363f53b47b5fb979ec",
+    "edits": []
+  },
+  "BLD.WMIOperation/WMIMethodName.cs": {
+    "before": "24db17c0420a1b53c23c71b89f2977933e29ebe7b473357db844f872de074a7d",
+    "edits": []
+  },
+  "BLD.WMIOperation/WMIMethodServices.cs": {
+    "before": "a86ba13a4e3ef0f6bd0fa8ab6f992cfd702cc4fcb361dcbe736f9812116f6820",
+    "edits": [
+      [
+        1,
+        1,
+        [
+          "using System.IO;"
+        ]
+      ],
+      [
+        2,
+        2,
+        [
+          "using System.Threading;"
+        ]
+      ],
+      [
+        7,
+        14,
+        [
+          "\tprivate const byte AckCommand = 128;",
+          "",
+          "\tprivate static readonly object SyncRoot = new object();"
+        ]
+      ],
+      [
+        18,
+        22,
+        []
+      ],
+      [
+        42,
+        43,
+        [
+          "\t\tbyte[] array = tuple.Item2;"
+        ]
+      ],
+      [
+        45,
+        47,
+        [
+          "\t\t\tint item = (array[5] << 8) + array[4];",
+          "\t\t\tint item2 = (array[7] << 8) + array[6];"
+        ]
+      ],
+      [
+        51,
+        54,
+        [
+          "\t\t\tbyte item3 = array[4];",
+          "\t\t\tint item4 = array[5];",
+          "\t\t\tint item5 = array[6];"
+        ]
+      ],
+      [
+        56,
+        57,
+        [
+          "\t\treturn (T)(object)array[4];",
+          "\t}",
+          "",
+          "\t/// <summary>",
+          "\t/// 读一个字节的结果。读不到（重试之后仍然失败）时返回 false，value 为 0。",
+          "\t/// 和 GetValue 不同，不会把“读失败”和一个真实的数值混在一起。",
+          "\t/// </summary>",
+          "\tpublic static bool TryGetByte(WMIMethodName wMIMethodName, out byte value)",
+          "\t{",
+          "\t\tTuple<bool, byte[]> tuple = ExcMethod(_MakeMethodPrams(WMIMethodType.Get, wMIMethodName));",
+          "\t\tbool readable = tuple.Item1 && tuple.Item2 != null && tuple.Item2.Length > 4;",
+          "\t\tvalue = (readable ? tuple.Item2[4] : ((byte)0));",
+          "\t\treturn readable;"
+        ]
+      ],
+      [
+        61,
+        62,
+        []
+      ],
+      [
+        64,
+        71,
+        [
+          "\t\treturn ExcMethod(array).Item1;"
+        ]
+      ],
+      [
+        75,
+        76,
+        []
+      ],
+      [
+        81,
+        88,
+        [
+          "\t\treturn ExcMethod(array).Item1;"
+        ]
+      ],
+      [
+        90,
+        90,
+        [
+          "\t/// <summary>",
+          "\t/// 调用固件接口。几个程序同时访问时这个接口会偶发失败，所以同一时间只进行一个调用，",
+          "\t/// 失败后等一小会儿再试，最多 3 次。",
+          "\t/// 读操作的应答里第 2 个字节是 0x80、第 4 个字节是功能号，不符合就当失败重试；",
+          "\t/// 写操作的应答不统一（写风扇上限时全是 0），只要没有抛异常就算成功。",
+          "\t/// </summary>"
+        ]
+      ],
+      [
+        92,
+        93,
+        [
+          "\t\tif (inData == null || inData.Length != 32)"
+        ]
+      ],
+      [
+        96,
+        97,
+        [
+          "\t\t// 这台机器的功能 20 只允许开启。所有 SetValue 重载最终都经过这里。",
+          "\t\tif (inData[1] == (byte)WMIMethodType.Set && inData[3] == (byte)WMIMethodName.MaxFanSpeedSwitch && inData[4] != 1)"
+        ]
+      ],
+      [
+        98,
+        99,
+        [
+          "\t\t\treturn Tuple.Create(false, (byte[])null);"
+        ]
+      ],
+      [
+        100,
+        102,
+        [
+          "\t\tlock (SyncRoot)"
+        ]
+      ],
+      [
+        103,
+        112,
+        [
+          "\t\t\tException lastError = null;",
+          "\t\t\tfor (int attempt = 0; attempt < 3; attempt++)",
+          "\t\t\t{",
+          "\t\t\t\ttry",
+          "\t\t\t\t{",
+          "\t\t\t\t\tusing ManagementObject managementObject = new ManagementObject(\"root\\\\WMI\", \"MICommonInterface.InstanceName='ACPI\\\\PNP0C14\\\\MIFS_0'\", null);",
+          "\t\t\t\t\tusing ManagementBaseObject methodParameters = managementObject.GetMethodParameters(\"MiInterface\");",
+          "\t\t\t\t\tmethodParameters[\"InData\"] = inData;",
+          "\t\t\t\t\tusing ManagementBaseObject managementBaseObject = managementObject.InvokeMethod(\"MiInterface\", methodParameters, null);",
+          "\t\t\t\t\tbyte[] array = (managementBaseObject == null) ? null : (managementBaseObject[\"OutData\"] as byte[]);",
+          "\t\t\t\t\tbool isRead = inData[1] == 250;",
+          "\t\t\t\t\tif (array != null && array.Length > 8 && (!isRead || (array[1] == AckCommand && array[3] == inData[3])))",
+          "\t\t\t\t\t{",
+          "\t\t\t\t\t\treturn new Tuple<bool, byte[]>(item1: true, array);",
+          "\t\t\t\t\t}",
+          "\t\t\t\t\tlastError = new IOException(\"固件应答格式不对\");",
+          "\t\t\t\t}",
+          "\t\t\t\tcatch (Exception ex)",
+          "\t\t\t\t{",
+          "\t\t\t\t\tlastError = ex;",
+          "\t\t\t\t}",
+          "\t\t\t\tif (attempt < 2)",
+          "\t\t\t\t{",
+          "\t\t\t\t\tThread.Sleep(250 * (attempt + 1));",
+          "\t\t\t\t}",
+          "\t\t\t}",
+          "\t\t\tConsole.WriteLine(\"固件接口调用失败: \" + lastError?.Message);"
+        ]
+      ]
+    ]
+  },
+  "BLD.WMIOperation/WMIMethodType.cs": {
+    "before": "0431d0033ceb43112721680dc8e20e82ad0c597be05df49b349b5ee84e9a1933",
+    "edits": []
+  },
+  "BLD.WMIOperation/WMIRGBKeyboardBrightnessLevel.cs": {
+    "before": "084597d379decaea72b216bc9c491f192b2a08a3bae68a6aa3fea4f8f975dd9b",
+    "edits": []
+  },
+  "BLD.WMIOperation/WMIRGBKeyboardMode.cs": {
+    "before": "8672197f17ff42f00b537bacb7b076411d6f242543455655c133b2d869a59f65",
+    "edits": []
+  },
+  "BLD.WMIOperation/WMIResultState.cs": {
+    "before": "5d6b336f7602775b23756d4ae035881f64e76f121501f55dacaeeae580fd4009",
+    "edits": []
+  },
+  "BLD.WMIOperation/WMISystemACType.cs": {
+    "before": "7a665eb808679f2420485f196fdf0669ac1fc30fbf2a95a98677f07086da451d",
+    "edits": []
+  },
+  "BLD.WMIOperation/WMISystemPerMode.cs": {
+    "before": "f6bde9b3c411558100949c112fa342ec9e13dbfc095a5e0fac637f7f65130027",
+    "edits": []
+  },
+  "BLD.WMIOperation/WMIUnKnow.cs": {
+    "before": "1d9cf95f82b82aa68a4aa0a02730bc1b8f8872b57f1def6f750a4034b95c79ed",
+    "edits": []
+  },
+  "Fonts/FangZheng.ttf": {
+    "file": "Fonts/FangZheng.ttf",
+    "sha": "5a5230493c3b7064dc5a7165e2abd78c1fd21bb82ba61f6b10e2db75e6cb52a4"
+  },
+  "Fonts/FangZhengFangSongJianTi-1.ttf": {
+    "file": "Fonts/FangZhengFangSongJianTi-1.ttf",
+    "sha": "e66b4d878404a583ea4b42d7498e794168fac13dca91d89f820295251fdc970b"
+  },
+  "Fonts/OpenSans-Regular.ttf": {
+    "file": "Fonts/OpenSans-Regular.ttf",
+    "sha": "8c23cd4f8fea19c5c6297f5399b91c6ffa40a23ca85939b8140abe5d755be2e6"
+  },
+  "Fonts/OpenSans-SemiBold.ttf": {
+    "file": "Fonts/OpenSans-SemiBold.ttf",
+    "sha": "6051acef68d8bbcdc870c2ee5db4b445053afec155fc259b9075d75504112580"
+  },
+  "Fonts/PangMenZheng.ttf": {
+    "file": "Fonts/PangMenZheng.ttf",
+    "sha": "4b96b79dc7fb8364d3559ffa0bd1ded94dc05458a5a0960452123103350c9097"
+  },
+  "Fonts/PangMenzhengdao_3.ttf": {
+    "file": "Fonts/PangMenzhengdao_3.ttf",
+    "sha": "366f576f1bf1d74b216977e6c8b43d60977134e4be6029e30034a91e1b51bf4a"
+  },
+  "Fonts/Raleway-Medium.ttf": {
+    "file": "Fonts/Raleway-Medium.ttf",
+    "sha": "fcf7e9e80aef735fb8f02be8a25f9de6d05ccc319be1ed154154c81e492e75e4"
+  },
+  "Fonts/Raleway-SemiBold.ttf": {
+    "file": "Fonts/Raleway-SemiBold.ttf",
+    "sha": "b1123d01524e81d216a80eb0d000e3be37f14a89c251940f477400ace7fef138"
+  },
+  "Fonts/Roboto-Medium.ttf": {
+    "file": "Fonts/Roboto-Medium.ttf",
+    "sha": "4ac8e03606ffa4c37f61a6510a2080f1f37a7054f4726c214887d3b23f72e369"
+  },
+  "Fonts/Roboto-Regular.ttf": {
+    "file": "Fonts/Roboto-Regular.ttf",
+    "sha": "319cff6e7a31f0f2a41c475dca42890aa5d19fe16017e2290f8c1d4e14f76481"
+  },
+  "Fonts/Saira-Regular.ttf": {
+    "file": "Fonts/Saira-Regular.ttf",
+    "sha": "324e18decc80951cfbed08ed230cc3dc47aea321fdb17b95df956498b0440306"
+  },
+  "Fonts/Saira-SemiBold.ttf": {
+    "file": "Fonts/Saira-SemiBold.ttf",
+    "sha": "e243909ac33b0fe6c985b75ac12a3fc4458598f33d458668652858c82cced7e6"
+  },
+  "Fonts/SourceHanSansCN-Medium.otf": {
+    "file": "Fonts/SourceHanSansCN-Medium.otf",
+    "sha": "f748b45d0253b2a9b80315a287daca65874f297122683c9e9eaf2ca16cbc283f"
+  },
+  "Fonts/YouSheBiaoTiHei.ttf": {
+    "file": "Fonts/YouSheBiaoTiHei.ttf",
+    "sha": "dab883d69fb713233ea5d9aff8d1f27ccc2b71e249143edf6ea08367784c5dba"
+  },
+  "GamingControlCenter.Dialogs/ColorPickerDialog.cs": {
+    "before": "1c528c51ba7aa51a99d01f74fa065ca70cb93814e5d13bc4f35fac4ecd7de84e",
+    "edits": [
+      [
+        14,
+        15,
+        [
+          "public partial class ColorPickerDialog : Window"
+        ]
+      ],
+      [
+        23,
+        47,
+        []
+      ],
+      [
+        67,
+        68,
+        [
+          "\t\t\tCroppedBitmap croppedBitmap = new CroppedBitmap(bitmapSource, new Int32Rect((int)((double)bitmapSource.PixelWidth * position.X / colorPicker.ActualWidth), (int)((double)bitmapSource.PixelHeight * position.Y / colorPicker.ActualHeight), 1, 1));"
+        ]
+      ],
+      [
+        222,
+        302,
+        []
+      ]
+    ]
+  },
+  "GamingControlCenter.Dialogs/CostomTipsDialog.cs": {
+    "before": "3be25861dae02303b70555577c54d46143f7758754e92bad88da48df64c4e5fb",
+    "edits": [
+      [
+        10,
+        11,
+        [
+          "public partial class CostomTipsDialog : Window"
+        ]
+      ],
+      [
+        15,
+        21,
+        []
+      ],
+      [
+        39,
+        76,
+        []
+      ]
+    ]
+  },
+  "GamingControlCenter.Dialogs/FastestTipsDialog.cs": {
+    "before": "d5c3e7ec56397c447253c30e2265810eef682a7ccde4601caaa935868c6b5de4",
+    "edits": [
+      [
+        10,
+        11,
+        [
+          "public partial class FastestTipsDialog : Window"
+        ]
+      ],
+      [
+        15,
+        21,
+        []
+      ],
+      [
+        39,
+        76,
+        []
+      ]
+    ]
+  },
+  "GamingControlCenter.Dialogs/GraphicsTipsDialog.cs": {
+    "before": "f2b31b038fdea3abaf16f8f9f9388cb9502e85f8802847d54b4e42a094e3de5c",
+    "edits": [
+      [
+        10,
+        11,
+        [
+          "public partial class GraphicsTipsDialog : Window"
+        ]
+      ],
+      [
+        13,
+        17,
+        []
+      ],
+      [
+        34,
+        68,
+        []
+      ]
+    ]
+  },
+  "GamingControlCenter.Dialogs/PowerTips.cs": {
+    "before": "14942319c54aefb80a2d4bdfc7c6c840a4cf8f6f7e078328810b559660126ffb",
+    "edits": [
+      [
+        10,
+        11,
+        [
+          "public partial class PowerTips : Window"
+        ]
+      ],
+      [
+        13,
+        19,
+        []
+      ],
+      [
+        42,
+        79,
+        []
+      ]
+    ]
+  },
+  "GamingControlCenter.KaronOC.dll": {
+    "binary": "8f6248c6525358fd914718827f711d3393e25847396f9678fdea2bb20ee48d16"
+  },
+  "GamingControlCenter.PCInfo/GPUClockService.cs": {
+    "before": "d83c642b9d0c822fe149e642b3302c9cae4ed94354fba6e823c6937619dde9ec",
+    "edits": []
+  },
+  "GamingControlCenter.Properties/Settings.cs": {
+    "before": "bd2070d102169dff0c0384177aef72bde009af4548d4d949feaab4e788c75bab",
+    "edits": []
+  },
+  "GamingControlCenter.Provider/KeyboardLightBrightnessEnums.cs": {
+    "before": "69b0404b5c7fad0c1efb39b3755d3f764fd34091f28fcb04232d86c4142b520d",
+    "edits": []
+  },
+  "GamingControlCenter.Provider/LogHelper.cs": {
+    "before": "e329e7954cd284206cd0f34638685c232beb728c36a792b1c22affacddba58b5",
+    "edits": [
+      [
+        8,
+        8,
+        [
+          "\tprivate static readonly object SyncRoot = new object();",
+          ""
+        ]
+      ],
+      [
+        22,
+        23,
+        [
+          "\t\t\t// 日志固定放在程序目录下（官方原版用的是“当前目录”，从别的地方启动程序时日志就跑到别处去了）",
+          "\t\t\tstring text = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, \"ErrorLog\");"
+        ]
+      ],
+      [
+        27,
+        29,
+        [
+          "\t\t\tstring path = Path.Combine(text, DateTime.Now.ToString(\"yyyy-MM-dd_HH\") + \"_Log.log\");",
+          "\t\t\tlock (SyncRoot)",
+          "\t\t\t{",
+          "\t\t\t\tFile.AppendAllText(path, DateTime.Now.ToString(\"yyyy-MM-dd:HH:mm:ss:ffff\") + \":\" + logInfo + \"\\r\\n\", Encoding.UTF8);",
+          "\t\t\t}",
+          "\t\t}",
+          "\t\tcatch",
+          "\t\t{",
+          "\t\t}",
+          "\t}",
+          "",
+          "\t/// <summary>删掉 keepDays 天之前的日志文件。官方原版每小时建一个文件、从不清理，一年下来攒了几千个。</summary>",
+          "\tpublic static void DeleteOldLogs(int keepDays)",
+          "\t{",
+          "\t\ttry",
+          "\t\t{",
+          "\t\t\tstring path = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, \"ErrorLog\");",
+          "\t\t\tif (!Directory.Exists(path))",
+          "\t\t\t{",
+          "\t\t\t\treturn;",
+          "\t\t\t}",
+          "\t\t\tDateTime now = DateTime.Now;",
+          "\t\t\tforeach (string item in Directory.EnumerateFiles(path, \"*_Log.log\"))",
+          "\t\t\t{",
+          "\t\t\t\tif ((now - File.GetLastWriteTime(item)).TotalDays > (double)keepDays)",
+          "\t\t\t\t{",
+          "\t\t\t\t\tFile.Delete(item);",
+          "\t\t\t\t}",
+          "\t\t\t}"
+        ]
+      ]
+    ]
+  },
+  "GamingControlCenter/App.xaml.cs": {
+    "source": "App.xaml.cs"
+  },
+  "GamingControlCenter/AutoTuning.cs": {
+    "source": "AutoTuning.cs"
+  },
+  "GamingControlCenter/CPU_INTERNAL_INFO.cs": {
+    "before": "1ba88656279f9997a46b1f8331bb35c93cebf25ee111a93ae60213fa056dba85",
+    "edits": []
+  },
+  "GamingControlCenter/CollectPoint.cs": {
+    "before": "5486e7f6d471ca13def4cc64e8bf79b0cc118af590fde2af8a2e9210fc7ef321",
+    "edits": []
+  },
+  "GamingControlCenter/ColorConversionHelper.cs": {
+    "before": "1101d69a62bf13308feb7d0fd463df275604fcd6de272aad1dfefae9ebbd8398",
+    "edits": []
+  },
+  "GamingControlCenter/ComputerInfo.cs": {
+    "before": "d93acc0ce6c5a941f81cdf6c42a74116c9003e682f450303eb433b1cff0e69d0",
+    "edits": []
+  },
+  "GamingControlCenter/DISK_INSTANCE_INFO.cs": {
+    "before": "0dc31c3e7986459b45089bdb453db582a0dacf88be1865cee56f586a3fd3c117",
+    "edits": []
+  },
+  "GamingControlCenter/DISK_INTERNAL_INFO.cs": {
+    "before": "4b32d119bf4b454708dd7bd7656066ec1de66ceaff18673af87b4bc627b82309",
+    "edits": []
+  },
+  "GamingControlCenter/DeviceInfoPage.cs": {
+    "before": "0f9036f2057113274fe5b73f8674175a0fda67963ac02b61c5246ce1aa099a55",
+    "edits": [
+      [
+        10,
+        11,
+        [
+          "public partial class DeviceInfoPage : Page"
+        ]
+      ],
+      [
+        12,
+        23,
+        []
+      ],
+      [
+        28,
+        68,
+        []
+      ]
+    ]
+  },
+  "GamingControlCenter/EFF_CLASS_CORES.cs": {
+    "before": "5ef9bd4a2319888edb840d581ac92dc54fdfd70761d3fff01a09192359dbe8bf",
+    "edits": []
+  },
+  "GamingControlCenter/FirmwareQueue.cs": {
+    "source": "FirmwareQueue.cs"
+  },
+  "GamingControlCenter/GPU_INTERNAL_INFO.cs": {
+    "before": "5814a2644c56b0734017b1ccd04349c80ef9a1c1b6306c7da55ada5aade3d299",
+    "edits": []
+  },
+  "GamingControlCenter/MEM_INTERNAL_INFO.cs": {
+    "before": "fc486abca48a5fe2a5eb33b875006c529a1f358212461083db58bd06fa167e18",
+    "edits": []
+  },
+  "GamingControlCenter/MainWindow.cs": {
+    "before": "2eb6c497e61c04eac73786cfb0ba84b7712d228c2d5d65d010a0c564552ab85b",
+    "edits": [
+      [
+        23,
+        23,
+        [
+          "using Drawing = System.Drawing;",
+          "using WinForms = System.Windows.Forms;"
+        ]
+      ],
+      [
+        28,
+        29,
+        [
+          "public partial class MainWindow : Window"
+        ]
+      ],
+      [
+        191,
+        192,
+        [
+          "\tprivate volatile bool _refreshCharts;"
+        ]
+      ],
+      [
+        193,
+        194,
+        [
+          "\tprivate const string AutoSettingKey = \"AutoTuning\";"
+        ]
+      ],
+      [
+        195,
+        196,
+        [
+          "\tprivate WinForms.NotifyIcon _trayIcon;"
+        ]
+      ],
+      [
+        197,
+        198,
+        [
+          "\tprivate WinForms.ToolStripMenuItem _trayAutoItem;"
+        ]
+      ],
+      [
+        199,
+        352,
+        [
+          "\tprivate bool _trayTipShown;"
+        ]
+      ],
+      [
+        366,
+        367,
+        []
+      ],
+      [
+        371,
+        372,
+        []
+      ],
+      [
+        383,
+        384,
+        []
+      ],
+      [
+        398,
+        399,
+        []
+      ],
+      [
+        410,
+        411,
+        []
+      ],
+      [
+        524,
+        525,
+        []
+      ],
+      [
+        529,
+        529,
+        [
+          "\t\t\t\t\tif (!_refreshCharts) { await Task.Delay(1000); continue; }",
+          "\t\t\t\t\tulong cpuusage = 0uL;"
+        ]
+      ],
+      [
+        530,
+        541,
+        [
+          "\t\t\t\t\tsystemusage.getProcessorState(out cpuusage, out currentcpufreq);",
+          "\t\t\t\t\tint cpucorecount = systemusage.getCpuCoreCount();"
+        ]
+      ],
+      [
+        554,
+        555,
+        []
+      ],
+      [
+        602,
+        602,
+        [
+          "\t\t\t\tif (!_refreshCharts) { await Task.Delay(1000); continue; }"
+        ]
+      ],
+      [
+        687,
+        687,
+        [
+          "\t\t\t\tif (!_refreshCharts) { await Task.Delay(1000); continue; }"
+        ]
+      ],
+      [
+        759,
+        760,
+        []
+      ],
+      [
+        764,
+        764,
+        [
+          "\t\t\t\t\tif (!_refreshCharts) { await Task.Delay(1000); continue; }"
+        ]
+      ],
+      [
+        770,
+        772,
+        []
+      ],
+      [
+        777,
+        778,
+        [
+          "\t\t\t\t\t\tif (Sensors.CpuTemperature > 0)",
+          "\t\t\t\t\t\t{",
+          "\t\t\t\t\t\t\tCPUThermometer.Text = Sensors.CpuTemperature.ToString();",
+          "\t\t\t\t\t\t}"
+        ]
+      ],
+      [
+        786,
+        787,
+        []
+      ],
+      [
+        801,
+        801,
+        [
+          "\t\t\t\tif (!_refreshCharts) { await Task.Delay(1000); continue; }"
+        ]
+      ],
+      [
+        850,
+        851,
+        []
+      ],
+      [
+        858,
+        859,
+        []
+      ],
+      [
+        866,
+        867,
+        []
+      ],
+      [
+        874,
+        875,
+        []
+      ],
+      [
+        915,
+        916,
+        [
+          "\t\t\t\tif (CustomMode == WMICPUPower.OpenState && !AutoTuning.Enabled)"
+        ]
+      ],
+      [
+        1080,
+        1081,
+        [
+          "\t\t_ = Task.Run(async delegate"
+        ]
+      ],
+      [
+        1084,
+        1084,
+        [
+          "\t\t\t\tif (!_refreshCharts) { await Task.Delay(1000); continue; }"
+        ]
+      ],
+      [
+        1085,
+        1086,
+        []
+      ],
+      [
+        1109,
+        1110,
+        [
+          "\t\t\t\t\tif (_currentvalue < fastestMode_FanSpeed_MinValue || _currentvalue > fastestMode_FanSpeed_MaxValue)"
+        ]
+      ],
+      [
+        1116,
+        1117,
+        [
+          "\t\t\t\t\tif (_currentvalue < playingMode_FanSpeed_MinValue || _currentvalue > playingMode_FanSpeed_MaxValue)"
+        ]
+      ],
+      [
+        1121,
+        1122,
+        [
+          "\t\t\t\telse if (!WorkMode.IsEnabled && (_currentvalue < workMode_FanSpeed_MinValue || _currentvalue > workMode_FanSpeed_MaxValue))"
+        ]
+      ],
+      [
+        1132,
+        1132,
+        [
+          "\tprivate readonly object _machineSettingsLock = new object();",
+          "",
+          "\tprivate string[] LoadMachineSettings(string path)",
+          "\t{",
+          "\t\tstring Encode(int v) => Convert.ToBase64String(_encode.GetBytes(v.ToString()));",
+          "\t\tstring version = Convert.ToBase64String(_encode.GetBytes(speedfileversion));",
+          "\t\tif (File.Exists(path))",
+          "\t\t{",
+          "\t\t\tstring[] rows = File.ReadAllLines(path);",
+          "\t\t\tif (rows.Length >= 9 && rows[0] == version)",
+          "\t\t\t{",
+          "\t\t\t\ttry",
+          "\t\t\t\t{",
+          "\t\t\t\t\tfor (int i = 1; i < 9; ++i)",
+          "\t\t\t\t\t\tbyte.Parse(_encode.GetString(Convert.FromBase64String(rows[i])));",
+          "\t\t\t\t\treturn rows;",
+          "\t\t\t\t}",
+          "\t\t\t\tcatch (Exception ex) when (ex is FormatException || ex is OverflowException)",
+          "\t\t\t\t{",
+          "\t\t\t\t\tLogHelper.WriteLog(\"AppMachineInfo\", ex);",
+          "\t\t\t\t}",
+          "\t\t\t}",
+          "\t\t\t// 留存损坏或不兼容的原件，不在启动时删除用户的设置。",
+          "\t\t\tstring copy = path + \".\" + DateTime.UtcNow.ToString(\"yyyyMMddHHmmssfffffff\") + \".bak\";",
+          "\t\t\tFile.Copy(path, copy);",
+          "\t\t\tLogHelper.WriteLog(\"AppMachineInfo\", \"设置格式无效，已备份至 \" + copy);",
+          "\t\t}",
+          "\t\tstring[] defaults = { version, Encode(fastestMode_FanSpeed_SaveValue), Encode(playingMode_FanSpeed_SaveValue),",
+          "\t\t\tEncode(workMode_FanSpeed_SaveValue), Encode(isInCustomMode), Encode(cpuTempWallData), Encode(splData),",
+          "\t\t\tEncode(spptData), Encode(coreClockOffsetData) };",
+          "\t\tStoreMachineSettings(path, defaults);",
+          "\t\treturn defaults;",
+          "\t}",
+          "",
+          "\tprivate static void StoreMachineSettings(string path, string[] rows)",
+          "\t{",
+          "\t\tstring temp = path + \".\" + Guid.NewGuid().ToString(\"N\") + \".tmp\";",
+          "\t\ttry",
+          "\t\t{",
+          "\t\t\tFile.WriteAllLines(temp, rows);",
+          "\t\t\tif (File.Exists(path))",
+          "\t\t\t\tFile.SetAttributes(path, File.GetAttributes(path) & ~FileAttributes.ReadOnly);",
+          "\t\t\tFile.Move(temp, path, true);",
+          "\t\t}",
+          "\t\tfinally",
+          "\t\t{",
+          "\t\t\tif (File.Exists(path))",
+          "\t\t\t\tFile.SetAttributes(path, File.GetAttributes(path) | FileAttributes.ReadOnly);",
+          "\t\t\tif (File.Exists(temp)) File.Delete(temp);",
+          "\t\t}",
+          "\t}",
+          ""
+        ]
+      ],
+      [
+        1134,
+        1143,
+        [
+          "\t\tlock (_machineSettingsLock)",
+          "\t\t{",
+          "\t\t\ttry",
+          "\t\t\t{",
+          "\t\t\t\tvar rows = LoadMachineSettings(Path.Combine(AppDomain.CurrentDomain.BaseDirectory, \"AppMachineInfo\"));",
+          "\t\t\t\tbyte Value(int i) => byte.Parse(_encode.GetString(Convert.FromBase64String(rows[i])));",
+          "\t\t\t\tfastestMode_FanSpeed_SaveValue = Math.Clamp(Value(1), fastestMode_FanSpeed_MinValue, fastestMode_FanSpeed_MaxValue);",
+          "\t\t\t\tplayingMode_FanSpeed_SaveValue = Math.Clamp(Value(2), playingMode_FanSpeed_MinValue, playingMode_FanSpeed_MaxValue);",
+          "\t\t\t\tworkMode_FanSpeed_SaveValue = Math.Clamp(Value(3), workMode_FanSpeed_MinValue, workMode_FanSpeed_MaxValue);",
+          "\t\t\t\tisInCustomMode = Value(4);",
+          "\t\t\t\tcpuTempWallData = Value(5);",
+          "\t\t\t\tsplData = Value(6);",
+          "\t\t\t\tspptData = Value(7);",
+          "\t\t\t\tcoreClockOffsetData = Value(8);",
+          "\t\t\t}",
+          "\t\t\tcatch (Exception ex) when (ex is IOException || ex is UnauthorizedAccessException)",
+          "\t\t\t{",
+          "\t\t\t\tLogHelper.WriteLog(\"读取 AppMachineInfo\", ex);",
+          "\t\t\t}",
+          "\t\t}"
+        ]
+      ],
+      [
+        1145,
+        1154,
+        [
+          "\tprivate void SaveToFile_AppMachineInfo(byte savedValue, int rowNum) =>",
+          "\t\tSaveToFile_AppMachineInfo(new[] { savedValue }, rowNum);"
+        ]
+      ],
+      [
+        1157,
+        1161,
+        [
+          "\t\tlock (_machineSettingsLock)"
+        ]
+      ],
+      [
+        1162,
+        1163,
+        [
+          "\t\t\ttry",
+          "\t\t\t{",
+          "\t\t\t\tstring path = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, \"AppMachineInfo\");",
+          "\t\t\t\tvar rows = LoadMachineSettings(path);",
+          "\t\t\t\tfor (int i = 0; i < savedValue.Length; ++i)",
+          "\t\t\t\t\trows[rowNum + i] = Convert.ToBase64String(_encode.GetBytes(savedValue[i].ToString()));",
+          "\t\t\t\tStoreMachineSettings(path, rows);",
+          "\t\t\t}",
+          "\t\t\tcatch (Exception ex) when (ex is IOException || ex is UnauthorizedAccessException)",
+          "\t\t\t{",
+          "\t\t\t\tLogHelper.WriteLog(\"保存 AppMachineInfo\", ex);",
+          "\t\t\t}"
+        ]
+      ],
+      [
+        1164,
+        1183,
+        []
+      ],
+      [
+        1191,
+        1191,
+        [
+          "\t\tShowPerformanceMode(m);",
+          "\t\tisFirstSetMode = false;",
+          "\t}",
+          "",
+          "\t/// 只更新按钮状态和图片。自动调节和它引起的变化走这里，不保存风扇值。",
+          "\tprivate void ShowPerformanceMode(WMISystemPerMode m)",
+          "\t{"
+        ]
+      ],
+      [
+        1215,
+        1216,
+        []
+      ],
+      [
+        1220,
+        1220,
+        [
+          "\t\tLogHelper.WriteLog(\"SetSP_PerformaceMode\", m.ToString());",
+          "\t\tbyte ceiling = SavedFanCeiling(CurrentShownMode());"
+        ]
+      ],
+      [
+        1221,
+        1223,
+        [
+          "\t\t// 先写模式，等它生效后再写风扇上限，否则上限会被新模式自己的默认值盖掉",
+          "\t\tFirmwareQueue.Post(delegate",
+          "\t\t{",
+          "\t\t\tWMIMethodServices.SetValue(WMIMethodName.SystemPerMode, m);",
+          "\t\t\tThread.Sleep(1500);",
+          "\t\t\tWMIMethodServices.SetValue(WMIMethodName.MaxFanSpeed, ceiling);",
+          "\t\t});"
+        ]
+      ],
+      [
+        1227,
+        1227,
+        [
+          "\t\t// 自动调节打开着时，界面上的风扇上限是它设置的，不能存成某个模式的值",
+          "\t\tif (AutoTuning.Enabled)",
+          "\t\t{",
+          "\t\t\treturn;",
+          "\t\t}"
+        ]
+      ],
+      [
+        1247,
+        1248,
+        [
+          "\t\tbyte value = SavedFanCeiling(CurrentShownMode());",
+          "\t\tMaxFanSpeed.Text = value.ToString();",
+          "\t\tMaxFanSpeedSlider.Value = (int)Set_MaxFanSpeedSlider();",
+          "\t}",
+          "",
+          "\t/// 界面上现在选中的模式：0 游戏 1 狂飙 2 办公。",
+          "\tprivate byte CurrentShownMode()",
+          "\t{",
+          "\t\tif (PerfsettingPage1.Visibility == Visibility.Visible || !FastestMode.IsEnabled)"
+        ]
+      ],
+      [
+        1249,
+        1250,
+        [
+          "\t\t\treturn 1;"
+        ]
+      ],
+      [
+        1251,
+        1252,
+        [
+          "\t\tif (!PlayingMode.IsEnabled)"
+        ]
+      ],
+      [
+        1253,
+        1254,
+        [
+          "\t\t\treturn 0;"
+        ]
+      ],
+      [
+        1255,
+        1256,
+        [
+          "\t\treturn 2;",
+          "\t}",
+          "",
+          "\t/// 某个模式保存的风扇上限。",
+          "\tprivate byte SavedFanCeiling(byte mode)",
+          "\t{",
+          "\t\tif (mode == 1)"
+        ]
+      ],
+      [
+        1257,
+        1258,
+        [
+          "\t\t\treturn fastestMode_FanSpeed_SaveValue;"
+        ]
+      ],
+      [
+        1259,
+        1259,
+        [
+          "\t\tif (mode == 0)",
+          "\t\t{",
+          "\t\t\treturn playingMode_FanSpeed_SaveValue;",
+          "\t\t}",
+          "\t\treturn workMode_FanSpeed_SaveValue;",
+          "\t}",
+          "",
+          "\t/// 把当前显示的模式保存的风扇上限写到固件（界面已经显示这个值）。",
+          "\tprivate void WriteShownFanCeiling()",
+          "\t{",
+          "\t\tbyte value = SavedFanCeiling(CurrentShownMode());",
+          "\t\tFirmwareQueue.Post(delegate",
+          "\t\t{",
+          "\t\t\tWMIMethodServices.SetValue(WMIMethodName.MaxFanSpeed, value);",
+          "\t\t});"
+        ]
+      ],
+      [
+        1264,
+        1265,
+        [
+          "\t\tFirmwareQueue.Post(delegate",
+          "\t\t{",
+          "\t\t\tWMIMethodServices.SetValue(WMIMethodName.TPLock, m);",
+          "\t\t});"
+        ]
+      ],
+      [
+        1270,
+        1271,
+        [
+          "\t\tFirmwareQueue.Post(delegate",
+          "\t\t{",
+          "\t\t\tWMIMethodServices.SetValue(WMIMethodName.Ambientlight, m);",
+          "\t\t});"
+        ]
+      ],
+      [
+        1276,
+        1277,
+        [
+          "\t\tFirmwareQueue.Post(delegate",
+          "\t\t{",
+          "\t\t\tWMIMethodServices.SetValue(WMIMethodName.FnLock, m);",
+          "\t\t});"
+        ]
+      ],
+      [
+        1282,
+        1283,
+        [
+          "\t\tFirmwareQueue.Post(delegate",
+          "\t\t{",
+          "\t\t\tWMIMethodServices.SetValue(WMIMethodName.GPUMode, m);",
+          "\t\t});"
+        ]
+      ],
+      [
+        1287,
+        1288,
+        [
+          "\t\tCPUFrequence.Text = (double.IsNaN(currentcpufreq) ? \"--\" : currentcpufreq.ToString(\"F2\"));"
+        ]
+      ],
+      [
+        1412,
+        1413,
+        [
+          "\t\tFirmwareQueue.Post(delegate"
+        ]
+      ],
+      [
+        1423,
+        1424,
+        [
+          "\t\tFirmwareQueue.Post(delegate"
+        ]
+      ],
+      [
+        1431,
+        1432,
+        [
+          "\t\tFirmwareQueue.Post(delegate"
+        ]
+      ],
+      [
+        1434,
+        1435,
+        [
+          "\t\t\tThread.Sleep(500);"
+        ]
+      ],
+      [
+        1495,
+        1496,
+        []
+      ],
+      [
+        1571,
+        1572,
+        [
+          "\t\t\t// 不等界面线程：界面正忙着时，在这里同步等会和界面互相卡住",
+          "\t\t\t((DispatcherObject)mainWindowHandle).Dispatcher.BeginInvoke((Action)delegate"
+        ]
+      ],
+      [
+        1573,
+        1579,
+        [
+          "\t\t\t\tmainWindowHandle.HandleModeEvent(Convert.ToByte(eVENTvalue));"
+        ]
+      ],
+      [
+        1637,
+        1638,
+        [
+          "\t\tFirmwareQueue.Post(delegate"
+        ]
+      ],
+      [
+        1647,
+        1648,
+        [
+          "\t\tFirmwareQueue.Post(() => WMIMethodServices.SetValue(WMIMethodName.MaxFanSpeedSwitch, m));"
+        ]
+      ],
+      [
+        1666,
+        1667,
+        []
+      ],
+      [
+        1723,
+        1724,
+        [
+          "\t\tFirmwareQueue.Post(delegate"
+        ]
+      ],
+      [
+        1734,
+        1735,
+        [
+          "\t\tFirmwareQueue.Post(delegate"
+        ]
+      ],
+      [
+        1745,
+        1746,
+        [
+          "\t\tFirmwareQueue.Post(delegate"
+        ]
+      ],
+      [
+        1782,
+        1783,
+        [
+          "\t\t// 自定义页面打开时风扇上限用狂飙模式的值；退出自定义页面时用当前模式的值",
+          "\t\tbyte ceiling = SavedFanCeiling(CurrentShownMode());",
+          "\t\tMaxFanSpeed.Text = ceiling.ToString();",
+          "\t\tMaxFanSpeedSlider.Value = (int)Set_MaxFanSpeedSlider();",
+          "\t\tFirmwareQueue.Post(delegate"
+        ]
+      ],
+      [
+        1785,
+        1785,
+        [
+          "\t\t\tisInCustomMode = (byte)((m == WMICPUPower.OpenState) ? 1 : 0);"
+        ]
+      ],
+      [
+        1787,
+        1788,
+        []
+      ],
+      [
+        1792,
+        1796,
+        [
+          "\t\t\t// 打开自定义功耗会让固件切到狂飙模式，等它切完再写风扇上限",
+          "\t\t\tThread.Sleep(1500);",
+          "\t\t\tWMIMethodServices.SetValue(WMIMethodName.MaxFanSpeed, ceiling);"
+        ]
+      ],
+      [
+        1819,
+        1819,
+        [
+          "\t\tIsVisibleChanged += (_, _) => _refreshCharts = IsVisible;"
+        ]
+      ],
+      [
+        1820,
+        1820,
+        [
+          "\t\tApp.EmergencyCleanup = EmergencyRestore;",
+          "\t\t// 自动调节默认打开，上次关掉过（设置里是 False）才保持关闭",
+          "\t\tif (ReadSetting(AutoSettingKey) != \"False\")",
+          "\t\t{",
+          "\t\t\tAutoTuning.Enable(firstTime: true);",
+          "\t\t}",
+          "\t\tif (App.StartMinimized)",
+          "\t\t{",
+          "\t\t\t// 开机自启时直接收到任务栏右下角，不在屏幕上闪一下窗口",
+          "\t\t\tWindowState = WindowState.Minimized;",
+          "\t\t\tShowInTaskbar = false;",
+          "\t\t}"
+        ]
+      ],
+      [
+        1822,
+        1823,
+        [
+          "\tprivate async void Window_Loaded(object sender, RoutedEventArgs e)"
+        ]
+      ],
+      [
+        1844,
+        1845,
+        [
+          "\t\tInitTray();",
+          "\t\tUpdateAutoButton();",
+          "\t\ttry { await Init_SettingsAsync(); }",
+          "\t\tcatch (Exception ex) { LogHelper.WriteLog(\"初始化设置\", ex); }",
+          "\t\tif (_exiting || _sessionEnding) return;",
+          "\t\t// 设置读完、界面显示出当前状态之后，自动调节才开始工作",
+          "\t\tAutoTuning.StateChanged += delegate",
+          "\t\t{",
+          "\t\t\tDispatcher.BeginInvoke((Action)delegate",
+          "\t\t\t{",
+          "\t\t\t\tShowAutoState();",
+          "\t\t\t});",
+          "\t\t};",
+          "\t\tAutoTuning.Start();",
+          "\t\tif (App.StartMinimized)",
+          "\t\t{",
+          "\t\t\t_trayTipShown = true;",
+          "\t\t\tHideToTray();",
+          "\t\t}"
+        ]
+      ],
+      [
+        1900,
+        1901,
+        [
+          "\t\t\tCroppedBitmap croppedBitmap = new CroppedBitmap(bitmapSource, new Int32Rect((int)((double)bitmapSource.PixelWidth * position.X / colorPicker.ActualWidth), (int)((double)bitmapSource.PixelHeight * position.Y / colorPicker.ActualHeight), 1, 1));"
+        ]
+      ],
+      [
+        1937,
+        1941,
+        [
+          "\t\tHideToTray();"
+        ]
+      ],
+      [
+        1965,
+        1965,
+        [
+          "\t\t\tLeaveAuto();"
+        ]
+      ],
+      [
+        1978,
+        1978,
+        [
+          "\t\t\tLeaveAuto();"
+        ]
+      ],
+      [
+        1982,
+        1982,
+        [
+          "",
+          "\t// ------------------------------------------------------------------ 自动调节",
+          "",
+          "\tprivate void AutoMode_Click(object sender, RoutedEventArgs e)",
+          "\t{",
+          "\t\tif (AutoTuning.Enabled)",
+          "\t\t{",
+          "\t\t\tTurnAutoOff(-1, remember: true);",
+          "\t\t}",
+          "\t\telse",
+          "\t\t{",
+          "\t\t\tTurnAutoOn();",
+          "\t\t}",
+          "\t}",
+          "",
+          "\tprivate void TurnAutoOn()",
+          "\t{",
+          "\t\tif (PerfsettingPage1.Visibility == Visibility.Visible)",
+          "\t\t{",
+          "\t\t\tSet_CustomMode(WMICPUPower.CloseState);",
+          "\t\t}",
+          "\t\tAutoTuning.Enable(firstTime: false);",
+          "\t\tAddUpdateAppSettings(AutoSettingKey, \"True\");",
+          "\t\tUpdateAutoButton();",
+          "\t\tLogHelper.WriteLog(\"自动调节\", \"已打开\");",
+          "\t}",
+          "",
+          "\t/// <summary>",
+          "\t/// 关掉自动调节，让位给手动控制。keepMode 是关掉之后要保持的模式（-1 表示界面上当前显示的模式）。",
+          "\t/// 当前状态是自动调节设置的时候，把机器恢复成这个模式的本来状态。",
+          "\t/// remember 为 true 时记到设置里（用“自动调节”按钮或托盘菜单关的，下次启动仍然关着）；",
+          "\t/// 因为手动选了模式而让位的只在这一次运行里有效，下次启动自动调节照常打开。",
+          "\t/// </summary>",
+          "\tprivate void TurnAutoOff(int keepMode, bool remember)",
+          "\t{",
+          "\t\tbool owned = AutoTuning.Owned;",
+          "\t\tbool wasQuiet = AutoTuning.Quiet;",
+          "\t\tAutoTuning.Disable();",
+          "\t\tif (remember)",
+          "\t\t{",
+          "\t\t\tAddUpdateAppSettings(AutoSettingKey, \"False\");",
+          "\t\t}",
+          "\t\tUpdateAutoButton();",
+          "\t\tbyte mode = (byte)((keepMode >= 0) ? keepMode : CurrentShownMode());",
+          "\t\tif (PerfsettingPage1.Visibility == Visibility.Visible)",
+          "\t\t{",
+          "\t\t\tPerfsettingPage1.Visibility = Visibility.Hidden;",
+          "\t\t\tPerfsettingPageHome.Visibility = Visibility.Visible;",
+          "\t\t}",
+          "\t\tShowPerformanceMode((WMISystemPerMode)mode);",
+          "\t\tbyte ceiling = SavedFanCeiling(mode);",
+          "\t\tMaxFanSpeed.Text = ceiling.ToString();",
+          "\t\tMaxFanSpeedSlider.Value = (int)Set_MaxFanSpeedSlider();",
+          "\t\tif (owned)",
+          "\t\t{",
+          "\t\t\tAutoTuning.RestoreStandard(mode, ceiling, direct: false);",
+          "\t\t\tSaveToFile_AppMachineInfo(new byte[4] { 0, cpuTempWallData, splData, spptData }, 4);",
+          "\t\t}",
+          "\t\tLogHelper.WriteLog(\"自动调节\", \"已关闭，保持模式 \" + mode);",
+          "\t}",
+          "",
+          "\t/// <summary>用户点了模式按钮：自动调节让位，接下来按官方原来的流程走。</summary>",
+          "\tprivate void LeaveAuto()",
+          "\t{",
+          "\t\tif (!AutoTuning.Enabled)",
+          "\t\t{",
+          "\t\t\treturn;",
+          "\t\t}",
+          "\t\tbool owned = AutoTuning.Owned;",
+          "\t\tbool wasQuiet = AutoTuning.Quiet;",
+          "\t\tAutoTuning.Disable();",
+          "\t\tUpdateAutoButton();",
+          "\t\t// 界面上的风扇上限先恢复成当前模式保存的值，官方流程接下来的保存就不会把自动调节的值存进去",
+          "\t\tbyte ceiling = SavedFanCeiling(CurrentShownMode());",
+          "\t\tMaxFanSpeed.Text = ceiling.ToString();",
+          "\t\tMaxFanSpeedSlider.Value = (int)Set_MaxFanSpeedSlider();",
+          "\t\tif (owned)",
+          "\t\t{",
+          "\t\t\t// 自定义功耗是自动调节打开的，先关掉它（排在官方流程的写入前面）",
+          "\t\t\tSaveToFile_AppMachineInfo(new byte[4] { 0, cpuTempWallData, splData, spptData }, 4);",
+          "\t\t\tFirmwareQueue.Post(delegate",
+          "\t\t\t{",
+          "\t\t\t\tif (WMIMethodServices.TryGetByte(WMIMethodName.CPUPower, out var custom) && custom == 1)",
+          "\t\t\t\t{",
+          "\t\t\t\t\tWMIMethodServices.SetValue(WMIMethodName.CPUPower, WMICPUPower.CloseState);",
+          "\t\t\t\t\tThread.Sleep(1500);",
+          "\t\t\t\t}",
+          "\t\t\t});",
+          "\t\t}",
+          "\t}",
+          "",
+          "\t/// <summary>固件报上来一次模式变化（键盘快捷键，或者控制中心自己写的）。</summary>",
+          "\tprivate void HandleModeEvent(byte value)",
+          "\t{",
+          "\t\tif (_exiting || _sessionEnding || value > 2) return;",
+          "\t\tif (AutoTuning.Enabled)",
+          "\t\t{",
+          "\t\t\tif (AutoTuning.IsSelfTriggered(value))",
+          "\t\t\t{",
+          "\t\t\t\tShowAutoState();",
+          "\t\t\t\treturn;",
+          "\t\t\t}",
+          "\t\t\t// 用户用键盘快捷键手动切了模式：自动调节让位，保持用户选的那个模式",
+          "\t\t\tLogHelper.WriteLog(\"自动调节\", \"检测到手动切换到模式 \" + value + \"，自动调节关闭\");",
+          "\t\t\tTurnAutoOff(value, remember: false);",
+          "\t\t\treturn;",
+          "\t\t}",
+          "\t\tLogHelper.WriteLog(\"模式变化\", value.ToString());",
+          "\t\tif (PerfsettingPage1.Visibility == Visibility.Visible)",
+          "\t\t{",
+          "\t\t\tSet_CustomMode(WMICPUPower.CloseState);",
+          "\t\t}",
+          "\t\tSetAP_PerformaceMode((WMISystemPerMode)value);",
+          "\t\tupdateUI_ModeToFanSpeed();",
+          "\t\tWriteShownFanCeiling();",
+          "\t}",
+          "",
+          "\t/// <summary>自动调节切换了状态：只更新显示（图片、按钮状态、风扇上限），不动保存的值。</summary>",
+          "\tprivate void ShowAutoState()",
+          "\t{",
+          "\t\tif (!AutoTuning.Enabled || !AutoTuning.Owned)",
+          "\t\t{",
+          "\t\t\treturn;",
+          "\t\t}",
+          "\t\tif (PerfsettingPage1.Visibility == Visibility.Visible)",
+          "\t\t{",
+          "\t\t\tPerfsettingPage1.Visibility = Visibility.Hidden;",
+          "\t\t\tPerfsettingPageHome.Visibility = Visibility.Visible;",
+          "\t\t}",
+          "\t\tShowPerformanceMode(AutoTuning.Quiet ? WMISystemPerMode.QuietMode : WMISystemPerMode.BalanceMode);",
+          "\t\tbyte ceiling = (byte)(AutoTuning.Quiet ? AutoTuning.CeilingQuiet : AutoTuning.HighCeiling);",
+          "\t\tMaxFanSpeed.Text = ceiling.ToString();",
+          "\t\tMaxFanSpeedSlider.Value = (int)Set_MaxFanSpeedSlider();",
+          "\t}",
+          "",
+          "\tprivate void UpdateAutoButton()",
+          "\t{",
+          "\t\tAutoMode.Foreground = new SolidColorBrush(AutoTuning.Enabled ? Color.FromRgb(0, 200, 255) : Colors.White);",
+          "\t\tif (_trayAutoItem != null)",
+          "\t\t{",
+          "\t\t\t_trayAutoItem.Checked = AutoTuning.Enabled;",
+          "\t\t}",
+          "\t}",
+          "",
+          "\t/// <summary>程序意外出错要退出时调用：不能让机器一直停在 35 W 的功耗墙上。</summary>",
+          "\tprivate static void EmergencyRestore()",
+          "\t{",
+          "\t\tMainWindow window = mainWindowHandle;",
+          "\t\tbool owned = AutoTuning.Owned;",
+          "\t\tbool wasQuiet = AutoTuning.Quiet;",
+          "\t\tAutoTuning.Disable();",
+          "\t\tif (owned && window != null)",
+          "\t\t{",
+          "\t\t\tAutoTuning.RestoreStandard((byte)(wasQuiet ? 2 : 0), (byte)(wasQuiet ? window.workMode_FanSpeed_SaveValue : window.playingMode_FanSpeed_SaveValue), direct: true);",
+          "\t\t}",
+          "\t}",
+          "",
+          "\t// ------------------------------------------------------------------ 任务栏托盘",
+          "",
+          "\tprivate void InitTray()",
+          "\t{",
+          "\t\t// Windows 注销或关机时不拦着窗口关闭",
+          "\t\tApplication.Current.SessionEnding += delegate",
+          "\t\t{",
+          "\t\t\t_sessionEnding = true;",
+          "\t\t\tif (!_exiting) EmergencyRestore();",
+          "\t\t};",
+          "\t\t_trayIcon = new WinForms.NotifyIcon",
+          "\t\t{",
+          "\t\t\tIcon = Drawing.Icon.ExtractAssociatedIcon(Environment.ProcessPath ?? Process.GetCurrentProcess().MainModule.FileName),",
+          "\t\t\tText = \"蛟龙游戏控制中心\",",
+          "\t\t\tVisible = true",
+          "\t\t};",
+          "\t\t_trayIcon.DoubleClick += delegate",
+          "\t\t{",
+          "\t\t\tDispatcher.BeginInvoke((Action)delegate",
+          "\t\t\t{",
+          "\t\t\t\tShowFromTray();",
+          "\t\t\t});",
+          "\t\t};",
+          "\t\tWinForms.ContextMenuStrip contextMenuStrip = new WinForms.ContextMenuStrip();",
+          "\t\tcontextMenuStrip.Items.Add(\"打开控制中心\", null, delegate",
+          "\t\t{",
+          "\t\t\tDispatcher.BeginInvoke((Action)delegate",
+          "\t\t\t{",
+          "\t\t\t\tShowFromTray();",
+          "\t\t\t});",
+          "\t\t});",
+          "\t\t_trayAutoItem = new WinForms.ToolStripMenuItem(\"自动调节\", null, delegate",
+          "\t\t{",
+          "\t\t\tDispatcher.BeginInvoke((Action)delegate",
+          "\t\t\t{",
+          "\t\t\t\tif (AutoTuning.Enabled)",
+          "\t\t\t\t{",
+          "\t\t\t\t\tTurnAutoOff(-1, remember: true);",
+          "\t\t\t\t}",
+          "\t\t\t\telse",
+          "\t\t\t\t{",
+          "\t\t\t\t\tTurnAutoOn();",
+          "\t\t\t\t}",
+          "\t\t\t});",
+          "\t\t});",
+          "\t\tcontextMenuStrip.Items.Add(_trayAutoItem);",
+          "\t\tcontextMenuStrip.Items.Add(new WinForms.ToolStripSeparator());",
+          "\t\tcontextMenuStrip.Items.Add(\"退出\", null, delegate",
+          "\t\t{",
+          "\t\t\tDispatcher.BeginInvoke((Action)delegate",
+          "\t\t\t{",
+          "\t\t\t\tExitApplication();",
+          "\t\t\t});",
+          "\t\t});",
+          "\t\t_trayIcon.ContextMenuStrip = contextMenuStrip;",
+          "\t}",
+          "",
+          "\t/// <summary>点关闭按钮时程序不退出：收到任务栏右下角，自动调节继续运行。</summary>",
+          "\tprivate void HideToTray()",
+          "\t{",
+          "\t\tHide();",
+          "\t\tif (_trayTipShown)",
+          "\t\t{",
+          "\t\t\treturn;",
+          "\t\t}",
+          "\t\t_trayTipShown = true;",
+          "\t\t_trayIcon.BalloonTipTitle = \"蛟龙游戏控制中心\";",
+          "\t\t_trayIcon.BalloonTipText = (AutoTuning.Enabled ? \"程序已收到任务栏右下角，自动调节继续运行。双击托盘图标可以再打开，右键可以退出。\" : \"程序已收到任务栏右下角。双击托盘图标可以再打开，右键可以退出。\");",
+          "\t\t_trayIcon.ShowBalloonTip(5000);",
+          "\t}",
+          "",
+          "\tpublic void ShowFromTray()",
+          "\t{",
+          "\t\tShowInTaskbar = true;",
+          "\t\tShow();",
+          "\t\t// 显示之后再还原：窗口是按最小化创建又藏起来的，先改 WindowState 再 Show 的话它还停在最",
+          "\t\t// 小化状态（实测）",
+          "\t\tWindowState = WindowState.Normal;",
+          "\t\tActivate();",
+          "\t}",
+          "",
+          "\t/// <summary>真正退出（托盘菜单“退出”）。当前是自动调节设置的安静状态时，先恢复成所选模式的本来状态。</summary>",
+          "\tpublic void ExitApplication()",
+          "\t{",
+          "\t\tif (_exiting) return;",
+          "\t\t_exiting = true;",
+          "\t\tShutdownButton.IsEnabled = false;",
+          "\t\tsource.Cancel();",
+          "\t\tbool owned = AutoTuning.Owned;",
+          "\t\tbool wasQuiet = AutoTuning.Quiet;",
+          "\t\tAutoTuning.Disable();",
+          "\t\tif (owned)",
+          "\t\t{",
+          "\t\t\tbyte mode = (byte)(wasQuiet ? 2 : 0);",
+          "\t\t\tAutoTuning.RestoreStandard(mode, SavedFanCeiling(mode), direct: true);",
+          "\t\t\tSaveToFile_AppMachineInfo(new byte[4] { 0, cpuTempWallData, splData, spptData }, 4);",
+          "\t\t}",
+          "\t\telse",
+          "\t\t{",
+          "\t\t\t// 可能刚关闭了自动调节，排队的手动恢复还没执行完。",
+          "\t\t\tFirmwareQueue.RunAndWait(() => { });",
+          "\t\t}",
+          "\t\tif (_trayIcon != null)",
+          "\t\t{",
+          "\t\t\t_trayIcon.Visible = false;",
+          "\t\t\t_trayIcon.Dispose();",
+          "\t\t}",
+          "\t\tApplication.Current.Shutdown();",
+          "\t}",
+          "",
+          "\tprivate bool _exiting;",
+          "",
+          "\tprivate bool _sessionEnding;",
+          "",
+          "\t/// <summary>关闭按钮和 Alt+F4 都只是收到任务栏右下角；真正退出走托盘菜单的“退出”。</summary>",
+          "\tprotected override void OnClosing(CancelEventArgs e)",
+          "\t{",
+          "\t\tif (_exiting || _sessionEnding)",
+          "\t\t{",
+          "\t\t\tbase.OnClosing(e);",
+          "\t\t\treturn;",
+          "\t\t}",
+          "\t\te.Cancel = true;",
+          "\t\tHideToTray();",
+          "\t}",
+          ""
+        ]
+      ],
+      [
+        2102,
+        2102,
+        [
+          "\t\t\tLeaveAuto();"
+        ]
+      ],
+      [
+        2112,
+        2112,
+        [
+          "\t\t\tLeaveAuto();"
+        ]
+      ],
+      [
+        2254,
+        2258,
+        [
+          "\t\t\t\t\tExitApplication();"
+        ]
+      ],
+      [
+        2269,
+        2270,
+        [
+          "\t\tKeyboardLightBrightness.AddHandler(UIElement.MouseLeftButtonUpEvent, new MouseButtonEventHandler(KeyboardLightBrightness_MouseLeftButtonUp), handledEventsToo: true);"
+        ]
+      ],
+      [
+        2281,
+        2282,
+        [
+          "\t\tKeyboardRGBColor.AddHandler(UIElement.MouseLeftButtonUpEvent, new MouseButtonEventHandler(KeyboardRGBColor_MouseLeftButtonUp), handledEventsToo: true);"
+        ]
+      ],
+      [
+        2291,
+        2291,
+        [
+          "\t\t// 自动调节打开时，风扇上限由它管：点一下先关掉自动调节，再点才调",
+          "\t\tif (AutoTuning.Enabled)",
+          "\t\t{",
+          "\t\t\tTurnAutoOff(-1, remember: false);",
+          "\t\t\treturn;",
+          "\t\t}"
+        ]
+      ],
+      [
+        2296,
+        2296,
+        [
+          "\t\tif (AutoTuning.Enabled)",
+          "\t\t{",
+          "\t\t\tTurnAutoOff(-1, remember: false);",
+          "\t\t\treturn;",
+          "\t\t}"
+        ]
+      ],
+      [
+        2306,
+        2307,
+        [
+          "\t\t// 这台机器不支持关闭风扇开关。",
+          "\t\tif (sender is ToggleButton button) button.IsChecked = true;"
+        ]
+      ],
+      [
+        2321,
+        2322,
+        [
+          "\t\tCPUTempWallSlider.AddHandler(UIElement.MouseLeftButtonUpEvent, new MouseButtonEventHandler(CPUTempWallSlider_MouseLeftButtonUp), handledEventsToo: true);"
+        ]
+      ],
+      [
+        2331,
+        2332,
+        [
+          "\t\tSPLSlider.AddHandler(UIElement.MouseLeftButtonUpEvent, new MouseButtonEventHandler(SPLSlider_MouseLeftButtonUp), handledEventsToo: true);"
+        ]
+      ],
+      [
+        2341,
+        2342,
+        [
+          "\t\tSPPTSlider.AddHandler(UIElement.MouseLeftButtonUpEvent, new MouseButtonEventHandler(SPPTSlider_MouseLeftButtonUp), handledEventsToo: true);"
+        ]
+      ],
+      [
+        2365,
+        2365,
+        [
+          "\t\t\tLeaveAuto();"
+        ]
+      ],
+      [
+        2377,
+        2377,
+        [
+          "\t\t\tLeaveAuto();"
+        ]
+      ],
+      [
+        2388,
+        2389,
+        [
+          "\t\tGPUCoreClockSlider.AddHandler(UIElement.MouseLeftButtonUpEvent, new MouseButtonEventHandler(GPUCoreClockSlider_MouseLeftButtonUp), handledEventsToo: true);"
+        ]
+      ],
+      [
+        2395,
+        2711,
+        []
+      ]
+    ]
+  },
+  "GamingControlCenter/NET_INTERNAL_INFO.cs": {
+    "before": "bc48e264482f1fc30a813d953a5e2e66b3a195f01fc98444a2a836ab01f4ba70",
+    "edits": []
+  },
+  "GamingControlCenter/OS_INTERNAL_INFO.cs": {
+    "before": "f1f1c83d1741dc991a5c990e480e13a3ad95757793d8e0fc9b64fc0d0c7999c8",
+    "edits": []
+  },
+  "GamingControlCenter/PCInfoFormat.cs": {
+    "before": "5ca1d3f19d7fc0f3589ed914c0631abb71183690e557225eda982bf104272639",
+    "edits": []
+  },
+  "GamingControlCenter/Sensors.cs": {
+    "source": "Sensors.cs"
+  },
+  "GamingControlCenter/StatusShare.cs": {
+    "source": "StatusShare.cs"
+  },
+  "GamingControlCenter/SystemUsage.cs": {
+    "before": "c983ce9f28d7531889c4bdd358a1170a9f29ff348f385357b88d3dd4492ac42d",
+    "edits": [
+      [
+        3,
+        3,
+        [
+          "using System.IO;"
+        ]
+      ],
+      [
+        5,
+        7,
+        [
+          "using System.Runtime.InteropServices;"
+        ]
+      ],
+      [
+        14,
+        21,
+        [
+          "\tprivate static ManagementObjectSearcher searcher = new ManagementObjectSearcher(new ObjectQuery(\"SELECT * FROM CIM_OperatingSystem\"));"
+        ]
+      ],
+      [
+        23,
+        23,
+        [
+          "",
+          "\tprivate static int _cpuCoreCount = -1;"
+        ]
+      ],
+      [
+        38,
+        39,
+        [
+          "\t/// <summary>处理器占用率（%）和真实频率（GHz）。读数在 Sensors 里，和自动调节共用。</summary>",
+          "\tpublic int getProcessorState(out ulong cpuusage, out double cpuGhz)"
+        ]
+      ],
+      [
+        40,
+        50,
+        [
+          "\t\tSensors.ReadProcessor(out var loadPercent, out cpuGhz);",
+          "\t\tcpuusage = (double.IsNaN(loadPercent) ? 0uL : ((ulong)Math.Round(loadPercent)));"
+        ]
+      ],
+      [
+        51,
+        57,
+        []
+      ],
+      [
+        61,
+        62,
+        [
+          "\t\tif (_cpuCoreCount >= 0)",
+          "\t\t{",
+          "\t\t\treturn _cpuCoreCount;",
+          "\t\t}"
+        ]
+      ],
+      [
+        64,
+        65,
+        [
+          "\t\t\t_cpuCoreCount = int.Parse(item[\"NumberOfCores\"].ToString());"
+        ]
+      ],
+      [
+        66,
+        68,
+        [
+          "\t\treturn Math.Max(_cpuCoreCount, 1);"
+        ]
+      ],
+      [
+        82,
+        82,
+        [
+          "\t/// <summary>固定硬盘的总容量和可用容量（字节）。</summary>"
+        ]
+      ],
+      [
+        84,
+        86,
+        []
+      ],
+      [
+        88,
+        89,
+        [
+          "\t\tforeach (DriveInfo drive in DriveInfo.GetDrives())"
+        ]
+      ],
+      [
+        90,
+        91,
+        [
+          "\t\t\ttry"
+        ]
+      ],
+      [
+        92,
+        93,
+        [
+          "\t\t\t\tif (drive.DriveType == DriveType.Fixed && drive.IsReady)"
+        ]
+      ],
+      [
+        94,
+        95,
+        [
+          "\t\t\t\t\tfreesize += (double)drive.AvailableFreeSpace;",
+          "\t\t\t\t\ttotalsize += (double)drive.TotalSize;"
+        ]
+      ],
+      [
+        96,
+        100,
+        [
+          "\t\t\t}",
+          "\t\t\tcatch (Exception)",
+          "\t\t\t{"
+        ]
+      ]
+    ]
+  },
+  "GamingControlCenter/UserControl1.cs": {
+    "before": "8812d09914981298755c0c6e5f92e2e4f28ef1ec9c63ce7b8352a8f94bec32b0",
+    "edits": [
+      [
+        12,
+        13,
+        [
+          "public partial class UserControl1 : UserControl"
+        ]
+      ],
+      [
+        19,
+        35,
+        []
+      ],
+      [
+        60,
+        64,
+        [
+          "\t\tcollectPoint.point.X = x;",
+          "\t\tcollectPoint.point.Y += 5.0;",
+          "\t\tdouble num = collectPoint.point.X * -1.0 + userControl1_Para.xWidth;"
+        ]
+      ],
+      [
+        70,
+        71,
+        [
+          "\t\ttextBlock.Margin = new Thickness(collectPoint.point.X, 0.0, 0.0, 0.0);"
+        ]
+      ],
+      [
+        81,
+        82,
+        [
+          "\t\tif (collectPoint.point.X > userControl1_Para.xWidth)"
+        ]
+      ],
+      [
+        88,
+        134,
+        []
+      ]
+    ]
+  },
+  "GamingControlCenter/UserControl1_Para.cs": {
+    "before": "5edbf6af0d9c809f6865566b1a9b4e6f3b1d20f118439c4ffbd0a569735d404c",
+    "edits": []
+  },
+  "GamingControlCenter/WmiService.cs": {
+    "before": "cc68788715fe6b2c30a6b8d692d5251a2673f3c8350d9a2214d55d5a42bff64e",
+    "edits": []
+  },
+  "Properties/AssemblyInfo.cs": {
+    "before": "aa5e1b04a4b280dd073a7d4ae015a6cec922f9d0bf04e43e8baf2d759122f9dc",
+    "edits": []
+  },
+  "app.config": {
+    "before": "7106c5a37226a16bb195217d71d6d02fd5f301e8f436bef2a7a36614b41300b3",
+    "edits": []
+  },
+  "app.ico": {
+    "binary": "ad16ba5f923188b1efa8e6f1e7543565d8d1b3d9a33cbc48403418815c09adb3"
+  },
+  "app.manifest": {
+    "before": "2991048e1792c36cbde65f17b61c0d9c50f2492c107cbebba588f459eeb3ef07",
+    "edits": []
+  },
+  "app.xaml": {
+    "before": "7405f2fc2562becea3c9cc2e984bc10aa7054867ffe1e498d865bc6e48ce54c9",
+    "edits": [
+      [
+        0,
+        1,
+        [
+          "<Application x:Class=\"GamingControlCenter.App\" xmlns=\"http://schemas.microsoft.com/winfx/2006/xaml/presentation\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" xmlns:local=\"clr-namespace:GamingControlCenter\" StartupUri=\"MainWindow.xaml\">"
+        ]
+      ]
+    ]
+  },
+  "controls/usercontrol1.xaml": {
+    "before": "573543401fb2f587fd4684f1ec8a45c95bfd3bdda4039d7ad5f3067400b0d827",
+    "edits": []
+  },
+  "deviceinfopage.xaml": {
+    "before": "b503c1facd1a27e34988c277ef69fc881f9014b19addd6c1e1419d16fe1c734d",
+    "edits": []
+  },
+  "dialogs/colorpickerdialog.xaml": {
+    "before": "260102fb7ed1670eda034d3f4665c36d50622cbf49599e2f7cbee49f2d251fb9",
+    "edits": []
+  },
+  "dialogs/costomtipsdialog.xaml": {
+    "before": "76a5fd3bbde782a51e176f65da5734bc3b78818b81c17ba3eb2f7e518af84e30",
+    "edits": []
+  },
+  "dialogs/fastesttipsdialog.xaml": {
+    "before": "5ab31c1d65d4aa5096b23f45e4f13faa8502d0cf5167ea4e1391a0c3cabcdc29",
+    "edits": []
+  },
+  "dialogs/graphicstipsdialog.xaml": {
+    "before": "6c61eb14e709ccc2d376e377a2ad86229082a360fd192638eecd1239089c54d9",
+    "edits": []
+  },
+  "dialogs/powertips.xaml": {
+    "before": "de99853207f7f176cf0f969aad5e3ac8773fae3b9364bb2f8a94595c6c4fd09e",
+    "edits": []
+  },
+  "lib/KaronOC.dll": {
+    "file": "KaronOC.dll",
+    "sha": "94faaa9d7130f904fb81a79c0b82e9e8d8cc7d5d083379f911e6a010f4fe2664"
+  },
+  "lib/MaterialDesignColors.dll": {
+    "file": "MaterialDesignColors.dll",
+    "sha": "5de492bd26a40447dd0db7f38aa52c5b3e86b9d45ef6e721b2a3493dfcb0aef4"
+  },
+  "lib/MaterialDesignThemes.Wpf.dll": {
+    "file": "MaterialDesignThemes.Wpf.dll",
+    "sha": "0266eba6b3eed14d36c6c33ddec975928a1286c3e6943f16a537dbb84da5dc18"
+  },
+  "lib/Namotion.Reflection.dll": {
+    "file": "Namotion.Reflection.dll",
+    "sha": "ebc93be923729410c0fbfec1c74e2d0544b8363cc0b2a6dfa2aa1b5898efdfc7"
+  },
+  "lib/NvAPIWrapper.dll": {
+    "file": "NvAPIWrapper.dll",
+    "sha": "9f3b5211076512a61d6fa80cb306478c40cfb6eb8a857d131e9692ca5c288350"
+  },
+  "lib/System.Management.dll": {
+    "file": "runtimes/win/lib/net6.0/System.Management.dll",
+    "sha": "7601769ed9a4ebc1c9e058170fe681ffaf6fd265b24a10f885aa14da78859c16"
+  },
+  "lib/System.ServiceProcess.ServiceController.dll": {
+    "file": "runtimes/win/lib/net6.0/System.ServiceProcess.ServiceController.dll",
+    "sha": "9e938ba30cac80116680d5e5e36bc759ec4c34394b760ea684d029efb9e032f4"
+  },
+  "mainwindow.xaml": {
+    "before": "eca26073e3a0dd0e99961089a212dfa23b607e204439c805d1ddba52b894b4ec",
+    "edits": [
+      [
+        77,
+        78,
+        [
+          "                          <TextBlock Name=\"CPUThermometer\" Grid.Column=\"1\" Grid.Row=\"1\" Foreground=\"#FFFFFF\" HorizontalAlignment=\"Right\" FontSize=\"20\" Text=\"--\" FontFamily=\"Fonts/#庞门正道标题体\" VerticalAlignment=\"Center\" />"
+        ]
+      ],
+      [
+        82,
+        83,
+        [
+          "                          <TextBlock Name=\"CPUFrequence\" Grid.Column=\"1\" Grid.Row=\"2\" Foreground=\"#FFFFFF\" HorizontalAlignment=\"Right\" FontSize=\"20\" Text=\"--\" FontFamily=\"Fonts/#庞门正道标题体\" VerticalAlignment=\"Center\" />"
+        ]
+      ],
+      [
+        177,
+        178,
+        [
+          "                          <TextBlock Name=\"GPUThermometer\" Grid.Column=\"1\" Grid.Row=\"1\" Foreground=\"#FFFFFF\" HorizontalAlignment=\"Right\" FontSize=\"20\" Text=\"--\" FontFamily=\"Fonts/#庞门正道标题体\" VerticalAlignment=\"Center\" />"
+        ]
+      ],
+      [
+        651,
+        652,
+        [
+          "                            <RowDefinition Height=\"0.75*\" />"
+        ]
+      ],
+      [
+        656,
+        657,
+        [
+          "                            <RowDefinition Height=\"*\" />",
+          "                            <RowDefinition Height=\"0.75*\" />"
+        ]
+      ],
+      [
+        658,
+        658,
+        [
+          "                          <StackPanel Grid.Column=\"1\" Grid.Row=\"5\" VerticalAlignment=\"Center\" HorizontalAlignment=\"Left\">",
+          "                            <Button Name=\"AutoMode\" Style=\"{StaticResource WorkingModeButtonStyle}\" Content=\"自动调节\" Cursor=\"Hand\" Click=\"AutoMode_Click\" ToolTip=\"打开后转速和功耗跟着负载走：低负载时安静，负载升高时自动放开。点模式按钮或者用键盘快捷键切模式，会自动关掉它。\" />",
+          "                          </StackPanel>"
+        ]
+      ]
+    ]
+  },
+  "styles.xaml": {
+    "before": "66b68468d0bae4e1137e2abe2e1a59eb83defd9b52841202914afa39620723d5",
+    "edits": [
+      [
+        1103,
+        1104,
+        [
+          "  <Style x:Key=\"MenuComboBox\" TargetType=\"{x:Type ComboBox}\">"
+        ]
+      ],
+      [
+        1152,
+        1153,
+        [
+          "  <Style x:Key=\"{x:Type ComboBox}\" TargetType=\"{x:Type ComboBox}\">"
+        ]
+      ]
+    ]
+  },
+  "蛟龙游戏控制中心.csproj": {
+    "source": "Project.template"
+  },
+  "GamingControlCenter/HardwareGate.cs": {
+    "source": "HardwareGate.cs"
+  }
+}

@@ -1,0 +1,61 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- 官方 0.3.15 的反编译工程（界面文件由 reference\tools\baml2xaml 还原成 XAML）。
+       程序集名保持不变，发布后直接覆盖官方安装目录里的同名 exe 和 dll。 -->
+  <PropertyGroup>
+    <AssemblyName>蛟龙游戏控制中心</AssemblyName>
+    <RootNamespace></RootNamespace>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <OutputType>WinExe</OutputType>
+    <UseWPF>True</UseWPF>
+    <!-- 只用到 Windows 窗体里的托盘图标（任务栏右下角），界面本身还是 WPF -->
+    <UseWindowsForms>True</UseWindowsForms>
+    <TargetFramework>net6.0-windows</TargetFramework>
+    <LangVersion>11.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <SatelliteResourceLanguages>zh-Hans</SatelliteResourceLanguages>
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+    <Deterministic>true</Deterministic>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="GamingControlCenter.KaronOC.dll" LogicalName="GamingControlCenter.KaronOC.dll" />
+    <None Remove="lib\**" />
+  </ItemGroup>
+
+  <!-- 图片、字体和超频库是程序目录里的独立文件（与官方安装目录一致） -->
+  <ItemGroup>
+    <Content Include="Assets\**" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="Fonts\**" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="lib\KaronOC.dll" Link="KaronOC.dll" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="MaterialDesignColors">
+      <HintPath>lib\MaterialDesignColors.dll</HintPath>
+    </Reference>
+    <Reference Include="MaterialDesignThemes.Wpf">
+      <HintPath>lib\MaterialDesignThemes.Wpf.dll</HintPath>
+    </Reference>
+    <Reference Include="Namotion.Reflection">
+      <HintPath>lib\Namotion.Reflection.dll</HintPath>
+    </Reference>
+    <Reference Include="NvAPIWrapper">
+      <HintPath>lib\NvAPIWrapper.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Management">
+      <HintPath>lib\System.Management.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ServiceProcess.ServiceController">
+      <HintPath>lib\System.ServiceProcess.ServiceController.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>
